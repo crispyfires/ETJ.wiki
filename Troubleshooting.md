@@ -1,7 +1,4 @@
-## Troubleshooting:  
-
-
-### Kodex Reports  
+## Kodex Reports  
 
 Thanks to our friend kyler45, there is a plugin included with the list called [Kodex](https://www.nexusmods.com/skyrimspecialedition/mods/157869) that allows us to run a report to see if there are added mods or mods not matching the list's expected outputs, to see if any of your files are out of date or possibly corrupted. To run it, open the MO2 Tools menu (the puzzle piece icon at the top) and select Generate Support Report:  
 
@@ -16,7 +13,7 @@ Reports will generate in the profile folder for your preferred profile:
 Grab the .html file it generates and share it in the support channel on the Discord when asked.  
 
 
-### Crashing  
+## Crashing  
 
 If you are running into a repeatable crash, the team will need the logs from when the game crashes. Logs can be located in this folder in your Documents:  
 
@@ -25,7 +22,7 @@ If you are running into a repeatable crash, the team will need the logs from whe
 The file will always be a .log file that starts with "crash," as seen in the screenshot above. We will also need to know the context of when the game is crashing; think things like location, what you're doing, if you have followers, if you were casting a spell or had an AOE spell going, time of day if it's when entering a cell at a certain time but not others, etc. More or less, if you think it's pertinent, more info is better than less.  
 
 
-### Landscape or Static Item Issues  
+## Landscape or Static Item Issues  
 
 If you find landscape holes/seams or find floating/clipping/broken static items, the team will need some information from you so we can fix this in Creation Kit:  
 
@@ -41,7 +38,7 @@ If you find landscape holes/seams or find floating/clipping/broken static items,
   <img width="1211" height="686" alt="image" src="https://github.com/user-attachments/assets/97d0f73e-5091-47b0-877a-751f76a6c07f" />  
 
 
-### Performance Improvements  
+## Performance Improvements  
 
 There are a few options to improve performance on the list:  
 
@@ -59,7 +56,7 @@ There are a few options to improve performance on the list:
 - [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557) is also included with the list if you want to use it to knock down VRAM usage from the textures the list uses. I highly recommend re-running all outputs AFTER Synthesis if you use VRAMr.
 
 
-### Re-Running Outputs  
+## Re-Running Outputs  
 
 You may need to re-run outputs from time-to-time: broken install, rule 11 additions, maybe you've got a better rig than me and want better DynDOLOD outputs. Our friends at The Modding Bordello [have put together a comprehensive guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Tool-Running-Guide) that they've kindly allowed us permission to link to that breaks down all of the tools you may need to mess with. I always recommend keeping the outputs in the order shown below:  
 
