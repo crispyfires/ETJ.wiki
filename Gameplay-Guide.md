@@ -1,6 +1,4 @@
-## Getting Started and Important Mods:  
-
-### Getting Started  
+## Getting Started  
 
 Create your character in Race Menu. There are presets available to test out by clicking on the Presets tab in the upper right-hand corner of the screen. You will have the option to Save Preset or Load Preset at the bottom of your screen- you can save your current build for future use, or load up one of the ones the list comes with from here. Please note that if you make a preset, the Discord has a channel to share it that will occasionally get included in the list!  
 
@@ -40,6 +38,8 @@ This list ships with [SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/
 Once in-game, you can enable SSSO3 by going to the Mod Configuration menu and selecting it. If everything is set up correctly, you'll be able to click "Enable Mod." This will close the MCM, but you can then re-open it and set your hotkeys/preferences accordingly. I recommend setting the timed save to save every 10-15 minutes to make sure you don't lose progress if you manage to die or CTD.  
 
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/84cff4dd-3816-48a4-b45d-486c1c56a62b" />  
+
+## Important Mods
 
 
 ### Dragonborn's Bestiary  
