@@ -1,5 +1,3 @@
-# ElderTeej Gameplay Guide  
-
 ## Getting Started and Important Mods:  
 
 ### Getting Started  
