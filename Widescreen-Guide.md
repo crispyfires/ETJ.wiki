@@ -12,6 +12,7 @@
 <img width="2560" height="1392" alt="widescreen12" src="https://github.com/user-attachments/assets/030b2be7-5287-4197-ac6b-fd49c3fa5d91" />
 <img width="2560" height="1392" alt="widescreen13" src="https://github.com/user-attachments/assets/59483437-9591-4747-b565-8306862a5ef6" />
 <img width="2560" height="1392" alt="widescreen14" src="https://github.com/user-attachments/assets/d39523ec-dfd8-4075-a948-618750f67466" />
+Hit install and replace.
 THEN you need to do 2 more steps to be safe
 Find this mod in the Outputs. Double click it to open the mod info.
 <img width="1775" height="962" alt="widescreen15" src="https://github.com/user-attachments/assets/691688a2-d03f-4a0e-aad4-fffa12e31117" />
