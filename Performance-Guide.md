@@ -1,5 +1,3 @@
-## Performance Improvements  
-
 There are a few options to improve performance on the list:  
 
 - Install the performance LODs [from the Nexus page](https://www.nexusmods.com/skyrimspecialedition/mods/154704). Place these below the standard DynDOLOD Outputs in the left pane, then enable them and disable the old ones.  
