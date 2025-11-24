@@ -1,5 +1,7 @@
 There are a few options to improve performance on the list:  
 
+- First, before you do anything else, enable [Upscaling](https://www.nexusmods.com/skyrimspecialedition/mods/156952) under the Lighting section in MO2, and adjust it to your liking. If that doesn't resolve the performance issues, then continue.
+
 - Install the performance LODs [from the Nexus page](https://www.nexusmods.com/skyrimspecialedition/mods/154704). Place these below the standard DynDOLOD Outputs in the left pane, then enable them and disable the old ones.  
 
 - The list has the most up-to-date [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230); the .toml file can be edited to enable/disable tweaks and memory fixes based on your PC. That file can be found in the below folder:  
