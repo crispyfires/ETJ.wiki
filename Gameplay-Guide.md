@@ -47,66 +47,6 @@ The list also ships with [The Dragonborn's Bestiary](https://www.nexusmods.com/s
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/f34d5c35-ad9b-41b4-8522-c90a2e18d6f9" />  
 
 
-### Quest Timing Changes  
-
-There are a few mods that delay the timing of quests/DLCs in the list:  
-
-- [Project AHO delay slavery](https://www.nexusmods.com/skyrimspecialedition/mods/37969): this adds an MCM option to delay the start of Project AHO. I hate running into that orc by accident! Enable the checkbox shown if you want to play through it.  
-  
-  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/613d7ec9-a0d4-45db-ad6d-51257f19d1ef" />  
-
-- [Timing is Everything](https://www.nexusmods.com/skyrimspecialedition/mods/25464): allows you to delay the DLCs and some other miscellaneous quests, also configurable in MCM:
-
-  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/26e85fa1-8505-47fe-bee7-63bd76594dd3" />
-
-  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/1bd3b373-c3d6-44e4-81b0-1dadf205d029" />  
-
-- [The Choice is Yours](https://www.nexusmods.com/skyrimspecialedition/mods/3850): adds dialogue boxes or optional conversation choices to begin patched quests instead of locking the player into them immediately.
-
-- [The Gray Cowl of Nocturnal](https://www.nexusmods.com/skyrimspecialedition/mods/141327): the list has an optional delayed start- the quest only triggers by touching the Gray Fox bust inside the House of the Thief located along the river between Ivarstead and Riften.  
-
-- [DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031): requires you to both be above level 25 and have finished the Yngol's Barrow quest before the mod Dac0da can be started.
-
-- [VIGILANT - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57961): requires you to have finished House of Horrors, Dac0da, and the Kindred Judgement quest from Dawnguard to begin Vigilant.
-
-- [GLEN-MORIL - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57963): makes it so you must do the following to start Glenmoril's main questline:
-
-  - be level 25+  
-  - complete Discerning the Transmundane  
-  - complete Waking Nightmare  
-  - complete At the Summit of Apocrypha (Dragonborn DLC)
-  - complete Censored Fate (Dac0da)  
-  - complete Act 4 of Vigilant (Vigilant)  
-  - complete Sacred Anatomancer (Vigilant)  
-  - complete Ghost in the Mirror (Glenmoril dream visitor quest – see below)  
-
-  You must do the following to start Glenmoril's meta quest:  
-
-  - trigger at least 1 space-time fracture  
-  - complete Censored Fate (requires Dac0da mod)  
-
-  You must do the following to start Glenmoril's dream visitor quest:  
-
-  - be level 25+ OR trigger at least 3 space-time fractures  
-  - complete Discerning the Transmundane  
-  - complete Waking Nightmare  
-  - complete Censored Fate (Dac0da)  
-  - complete Act 4 of Vigilant (Vigilant)  
-  - complete Sacred Anatomancer (Vigilant)  
-  - sleep  
-
-- [UNSLAAD - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57966): makes it so you must do the following to start Unslaad:  
-
-  - be level 25+  
-  - complete Dragonslayer (final main quest)  
-  - complete Censored Fate (Dac0da)  
-  - complete Act 4 of Vigilant (Vigilant)  
-  - complete Sacred Anatomancer (Vigilant)  
-  - complete Feast of Love (Glen-Moril)  
- 
-- [Radiant Requirements MCM](https://www.nexusmods.com/skyrimspecialedition/mods/45427): allows you to delay certain radiant quests until you're a certain level.
-
-
 ### Combat  
 The list has a few major changes to combat to be aware of:  
 
