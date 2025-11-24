@@ -74,11 +74,11 @@ There are a few mods that delay the timing of quests/DLCs in the list:
   - be level 25+  
   - complete Discerning the Transmundane  
   - complete Waking Nightmare  
-  - complete At the Summit of Apocrypha (requires Dragonborn DLC)  
-  - complete Censored Fate (requires Dac0da mod)  
-  - complete Act 4 of Vigilant (requires Vigilant mod)  
-  - complete Sacred Anatomancer (requires Vigilant mod)  
-  - complete Ghost in the Mirror (Glenmoril dream visitor quest - see below)  
+  - complete At the Summit of Apocrypha (Dragonborn DLC)
+  - complete Censored Fate (Dac0da)  
+  - complete Act 4 of Vigilant (Vigilant)  
+  - complete Sacred Anatomancer (Vigilant)  
+  - complete Ghost in the Mirror (Glenmoril dream visitor quest – see below)  
 
   You must do the following to start Glenmoril's meta quest:  
 
@@ -90,19 +90,19 @@ There are a few mods that delay the timing of quests/DLCs in the list:
   - be level 25+ OR trigger at least 3 space-time fractures  
   - complete Discerning the Transmundane  
   - complete Waking Nightmare  
-  - complete Censored Fate (requires Dac0da mod)  
-  - complete Act 4 of Vigilant (requires Vigilant mod)  
-  - complete Sacred Anatomancer (requires Vigilant mod)  
+  - complete Censored Fate (Dac0da)  
+  - complete Act 4 of Vigilant (Vigilant)  
+  - complete Sacred Anatomancer (Vigilant)  
   - sleep  
 
 - [UNSLAAD - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57966): makes it so you must do the following to start Unslaad:  
 
   - be level 25+  
   - complete Dragonslayer (final main quest)  
-  - complete Censored Fate (requires Dac0da mod)  
-  - complete Act 4 of Vigilant (requires Vigilant mod)  
-  - complete Sacred Anatomancer (requires Vigilant mod)  
-  - complete Feast of Love (requires Glen-Moril mod)  
+  - complete Censored Fate (Dac0da)  
+  - complete Act 4 of Vigilant (Vigilant)  
+  - complete Sacred Anatomancer (Vigilant)  
+  - complete Feast of Love (Glen-Moril)  
  
 - [Radiant Requirements MCM](https://www.nexusmods.com/skyrimspecialedition/mods/45427): allows you to delay certain radiant quests until you're a certain level.
 
