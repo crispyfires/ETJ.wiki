@@ -114,7 +114,7 @@ The list has a few major changes to combat to be aware of:
 
 - [Dual Wield Parrying SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/85505): adds a separate block button so you can have left-hand items equipped and still block. Also allows for spells in your left hand. Default key is set to Mouse4, but the Posts tab has the scan codes the included ini file needs if you want to change it for yourself. You will also need to change the Valhalla MCM options if you change your block key:
 
-  <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/bf6c2cee-5f6c-4dce-834a-900a4be4419f" />  
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/bf6c2cee-5f6c-4dce-834a-900a4be4419f" />  
 
 
 - [TK Dodge NG](https://www.nexusmods.com/skyrimspecialedition/mods/115408): adds a dodge roll mechanic. List default is tap to dodge, set to the sprint key.  
