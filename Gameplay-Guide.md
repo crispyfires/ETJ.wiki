@@ -4,23 +4,23 @@ Create your character in Race Menu. There are presets available to test out by c
 
 You'll see a couple of start up screens:
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/37529f07-474d-44bf-a8a6-61e777a75f0e" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/37529f07-474d-44bf-a8a6-61e777a75f0e" />  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/15593599-948b-4a5b-b08e-44bf3c77905e" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/15593599-948b-4a5b-b08e-44bf3c77905e" />  
 
 Follow their advice and let everything load before looting the room and speaking to the dragon at the end of the hall. You'll see the following screen when ready:  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/9a78f4b7-d110-4064-9b80-5e8b253d948f" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/9a78f4b7-d110-4064-9b80-5e8b253d948f" />  
 
 Once you speak to the dragon, you can pick a start for Alternate Perspective, then walk out the door next to him to begin the game. There is also a button behind the table to your immediate left that will let you do the vanilla game start, but at the end of the bear cave.  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/aacc0172-8f4a-4723-a190-c712359c80d0" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/aacc0172-8f4a-4723-a190-c712359c80d0" />  
 
 After beginning your preferred start, you'll be prompted to enable Survival Mode if you want to, then you will be prompted to pick a deity.  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/3d9a3f8a-166c-47e3-928a-82fbe8bf39b2" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/3d9a3f8a-166c-47e3-928a-82fbe8bf39b2" />  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/8b742088-6f18-41f0-8451-8badb02cde92" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/8b742088-6f18-41f0-8451-8badb02cde92" />  
 
 Once you've completed this, drop a manual save. I would recommend exiting after this save so you can let the Skyrim Save System Overhaul 3 Utility set things up so you can utilize that mod. It's extremely helpful in maintaining a healthy save, which is crucial in a list like this.  
 
@@ -31,11 +31,11 @@ Once you've completed this, drop a manual save. I would recommend exiting after 
 
 This list ships with [SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502), as mentioned above. If you followed the steps above, restarting Skyrim should allow you to simply enable the mod. You can verify this by going to the following folder:  
 
-<img width="1875" height="1095" alt="image" src="https://github.com/user-attachments/assets/4b4bb6e4-2504-4216-92c0-86af8c27748e" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/4b4bb6e4-2504-4216-92c0-86af8c27748e" />  
 
 Once in-game, you can enable SSSO3 by going to the Mod Configuration menu and selecting it. If everything is set up correctly, you'll be able to click "Enable Mod." This will close the MCM, but you can then re-open it and set your hotkeys/preferences accordingly. I recommend setting the timed save to save every 10-15 minutes to make sure you don't lose progress if you manage to die or CTD.  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/84cff4dd-3816-48a4-b45d-486c1c56a62b" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/84cff4dd-3816-48a4-b45d-486c1c56a62b" />  
 
 ## Important Mods
 
@@ -44,7 +44,7 @@ Once in-game, you can enable SSSO3 by going to the Mod Configuration menu and se
 
 The list also ships with [The Dragonborn's Bestiary](https://www.nexusmods.com/skyrimspecialedition/mods/123521), a mod that adds a menu to show you information on enemies, animals, or even ingredients you've come across. You can access it from the Esc menu or by pressing K.  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/f34d5c35-ad9b-41b4-8522-c90a2e18d6f9" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/f34d5c35-ad9b-41b4-8522-c90a2e18d6f9" />  
 
 
 ### Quest Timing Changes  
@@ -53,13 +53,13 @@ There are a few mods that delay the timing of quests/DLCs in the list:
 
 - [Project AHO delay slavery](https://www.nexusmods.com/skyrimspecialedition/mods/37969): this adds an MCM option to delay the start of Project AHO. I hate running into that orc by accident! Enable the checkbox shown if you want to play through it.  
   
-  <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/613d7ec9-a0d4-45db-ad6d-51257f19d1ef" />  
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/613d7ec9-a0d4-45db-ad6d-51257f19d1ef" />  
 
 - [Timing is Everything](https://www.nexusmods.com/skyrimspecialedition/mods/25464): allows you to delay the DLCs and some other miscellaneous quests, also configurable in MCM:
 
-  <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/26e85fa1-8505-47fe-bee7-63bd76594dd3" />
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/26e85fa1-8505-47fe-bee7-63bd76594dd3" />
 
-  <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/1bd3b373-c3d6-44e4-81b0-1dadf205d029" />  
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/1bd3b373-c3d6-44e4-81b0-1dadf205d029" />  
 
 - [The Choice is Yours](https://www.nexusmods.com/skyrimspecialedition/mods/3850): adds dialogue boxes or optional conversation choices to begin patched quests instead of locking the player into them immediately.
 
@@ -128,16 +128,16 @@ The list has a few major changes to combat to be aware of:
 
 The list includes [CBBE 3BBB](https://www.nexusmods.com/skyrimspecialedition/mods/30174) and [HIMBO](https://www.nexusmods.com/skyrimspecialedition/mods/46311) to change the bodies in-game and [OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016) (mod pages are NSFW- be warned) to distribute the different preset bodies throughout Skyrim. There is also a SFW profile as well with nevernude bodies as the default; simply select the Nevernude Default profile:  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/7eade1af-a5b0-4a3d-a0f2-d10874c79908" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/7eade1af-a5b0-4a3d-a0f2-d10874c79908" />  
 Please note: **DO NOT** disable the non-Nevernude Bodyslide outputs, the Nevernude Outputs are **only** the updated nude bodies, so the other outputs are needed for the outfits to work.   
 
 I recommend using the Group Manager function to load my pre-made groups and add your outfits to them in the interest of running the tool easier/more efficient in the future:  
 
-<img width="1299" height="695" alt="image" src="https://github.com/user-attachments/assets/ef831c70-e0b9-4f5b-8358-fc195f66f3ee" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/ef831c70-e0b9-4f5b-8358-fc195f66f3ee" />  
 
 Hit "Browse," then load "ElderTeej.xml" and you should have 2 groups, Female and Male. You can add outfits to either group and hit "Save" to keep them permanently in the groups I set up.  
 
-<img width="786" height="493" alt="image" src="https://github.com/user-attachments/assets/5ab71e74-dd1b-4781-8f09-8b7be9a83317" />  
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/5ab71e74-dd1b-4781-8f09-8b7be9a83317" />  
 
 Do not forget to choose the appropriate Bodyslide Outputs folder for the gender you are generating, as I have them separated.  
 
