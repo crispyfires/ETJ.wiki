@@ -1,1 +1,1 @@
-Welcome to the ETJ wiki!
+Welcome to the ElderTeej wiki!
