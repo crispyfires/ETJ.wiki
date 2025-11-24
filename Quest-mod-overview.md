@@ -1,3 +1,14 @@
+## Skyrim Extended Cut - Saints and Seducers
+[Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) greatly expands the Saints and Seducers questline from the Creation Club, featuring professionally voice-acted NPCs and a fully rebuilt Shivering Isles, paying homage to _Oblivion_'s _Shivering Isles_ DLC.
+
+Prerequisites: Level at or above 20, The Mind of Madness
+How to start: Enter Solitude.
+Followers with commentary: 
+
+## Vigilant
+[Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849) adds a DLC-sized questline for the Vigilants of Stendarr, pitting you against Daedra and horrors beyond imagining. 
+
+Prerequisites:
 ## Quest Timing Changes  
 
 There are a few mods that delay the timing of quests/DLCs in the list:  
