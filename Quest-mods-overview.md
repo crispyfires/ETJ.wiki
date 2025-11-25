@@ -39,8 +39,6 @@ There are a few mods that delay the timing of quests/DLCs in the list:
 
   <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/1bd3b373-c3d6-44e4-81b0-1dadf205d029" />  
 
-- [The Choice is Yours](https://www.nexusmods.com/skyrimspecialedition/mods/3850): adds dialogue boxes or optional conversation choices to begin patched quests instead of locking the player into them immediately.
-
 - [The Gray Cowl of Nocturnal](https://www.nexusmods.com/skyrimspecialedition/mods/141327): the list has an optional delayed start- the quest only triggers by touching the Gray Fox bust inside the House of the Thief located along the river between Ivarstead and Riften.  
 
 - [DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031): requires you to both be above level 25 and have finished the Yngol's Barrow quest before the mod Dac0da can be started.
