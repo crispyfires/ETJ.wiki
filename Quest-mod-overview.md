@@ -8,9 +8,14 @@ How to start: Enter Solitude.
 Followers with commentary: 
 
 ## Vigilant
-[Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849) adds a DLC-sized questline for the Vigilants of Stendarr, pitting you against Daedra and horrors beyond imagining. 
+[Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849) adds a DLC-sized questline for the Vigilants of Stendarr, pitting you against Daedra and horrors beyond imagining.
+Delayed by [VIGILANT - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57961).
 
-Prerequisites:
+Prerequisites: House of Horrors, Dac0da, and Kindred Judgement (Dawnguard)
+
+Followers with commentary: Auri, Gore (whose integration goes far beyond commentary and is a mini-DLC of its own)
+
+
 ## Quest Timing Changes  
 
 There are a few mods that delay the timing of quests/DLCs in the list:  
@@ -30,8 +35,6 @@ There are a few mods that delay the timing of quests/DLCs in the list:
 - [The Gray Cowl of Nocturnal](https://www.nexusmods.com/skyrimspecialedition/mods/141327): the list has an optional delayed start- the quest only triggers by touching the Gray Fox bust inside the House of the Thief located along the river between Ivarstead and Riften.  
 
 - [DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031): requires you to both be above level 25 and have finished the Yngol's Barrow quest before the mod Dac0da can be started.
-
-- [VIGILANT - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57961): requires you to have finished House of Horrors, Dac0da, and the Kindred Judgement quest from Dawnguard to begin Vigilant.
 
 - [GLEN-MORIL - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57963): makes it so you must do the following to start Glenmoril's main questline:
 
