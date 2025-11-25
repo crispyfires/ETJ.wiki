@@ -13,6 +13,7 @@ Prerequisites: Level at or above 20, The Mind of Madness
 How to start: Enter Solitude.
 
 Followers with commentary: 
+## Tales of Skyrim - Berserkyr
 
 ## Vigilant
 [Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849) adds a DLC-sized questline for the Vigilants of Stendarr, pitting you against Daedra and horrors beyond imagining.
