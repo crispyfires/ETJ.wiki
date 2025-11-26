@@ -1,18 +1,19 @@
-## Auri
+## Super followers
+### Auri
 
-## Gore 
+### Gore 
 
-## Inigo
+### Inigo
 
-## Lucien
+### Lucien
 
-## Lucifer
+### Lucifer
 
-## Melana
+### Melana
 
-## Redcap
+### Redcap
 
-## Remiel
+### Remiel
 
-## Xelzaz
+### Xelzaz
 Modpage: [Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)
