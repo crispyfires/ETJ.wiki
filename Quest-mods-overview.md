@@ -25,7 +25,9 @@ Followers with commentary:
 ## Skyrim Extended Cut - Saints and Seducers
 [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) greatly expands the Saints and Seducers questline from the Creation Club, featuring professionally voice-acted NPCs and a fully rebuilt Shivering Isles, paying homage to _Oblivion_'s Shivering Isles DLC.
 
-Prerequisites: Level at or above 20, The Mind of Madness
+Prerequisites: 
+- Level at or above 20 
+- The Mind of Madness
 
 How to start: Enter Solitude.
 
@@ -43,7 +45,10 @@ Delayed by [VIGILANT - Delayed Start](https://www.nexusmods.com/skyrimspecialedi
 
 Prerequisites: House of Horrors, Dac0da, and Kindred Judgement (Dawnguard)
 
-Followers with commentary: Auri, Gore (whose integration goes far beyond commentary and is a mini-DLC of its own), all of the followers from Khajiit will Follow
+Followers with commentary:
+- Auri 
+- Gore (whose integration goes far beyond commentary and is a mini-DLC of its own)
+- Bikhai (Khajiit Will Follow)
 
 ## Warden of the Coast 
 
