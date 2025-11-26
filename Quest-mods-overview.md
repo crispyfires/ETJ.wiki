@@ -1,5 +1,6 @@
 ## Beyond Reach
-Followers with commentary: Remiel
+Followers with commentary: 
+- Remiel
 
 ## Clockwork
 Prerequisites: Level at or above 15
@@ -32,6 +33,7 @@ Prerequisites:
 How to start: Enter Solitude.
 
 Followers with commentary: 
+- Gore
 
 ## Sirenroot
 
