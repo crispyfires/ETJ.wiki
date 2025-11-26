@@ -1,6 +1,6 @@
-### Auri
+## Auri
 
-### Gore 
+## Gore 
 Modpage: 
 
 Location: Peak's Shade Tower
@@ -14,21 +14,21 @@ Modded quest commentary:
 Faction dislikes: 
 - Will leave you if you join the Dark Brotherhood
 
-### Inigo
+## Inigo
 
-### Lucien
+## Lucien
 
-### Lucifer
+## Lucifer
 
-### Melana
+## Melana
 
-### Redcap
+## Redcap
 
-### Remiel
+## Remiel
 
-### S'ariq
+## S'ariq
 
-### Xelzaz
+## Xelzaz
 Modpage: [Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)
 
 Location:
