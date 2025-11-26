@@ -6,7 +6,7 @@ Modpage:
 
 Location: Peak's Shade Tower
 
-Playstyle: Heavy armor, two handed
+Recommended playstyle: Heavy armor, two handed
 
 Modded quest commentary:
 - Extended Cut - Saints and Seducers
