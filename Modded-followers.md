@@ -1,4 +1,3 @@
-## Super followers
 ### Auri
 
 ### Gore 
@@ -38,6 +37,3 @@ Modded quest commentary:
 - Sirenroot
 
 Faction dislikes: 
-
-## Regular followers
-### Among-the-Hist (Interesting NPCs)
