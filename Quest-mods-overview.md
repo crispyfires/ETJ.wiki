@@ -49,6 +49,9 @@ Followers with commentary:
 - Auri 
 - Gore (whose integration goes far beyond commentary and is a mini-DLC of its own)
 - Bikhai (Khajiit Will Follow)
+- Ma'kara (Khajiit Will Follow)
+- Nanak (Khajiit Will Follow)
+- S'ariq (Khajiit Will Follow)
 
 ## Warden of the Coast 
 
