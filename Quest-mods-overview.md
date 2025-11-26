@@ -20,6 +20,7 @@ Prerequisites:
 Followers with commentary:
 
 ## Helgen Reborn
+## Moon and Star
 
 ## Moonpath to Elsweyr
 
