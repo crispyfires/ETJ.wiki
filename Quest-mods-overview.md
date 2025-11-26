@@ -58,6 +58,8 @@ Followers with commentary:
 
 ## Warden of the Coast 
 
+## Teldryn Serious
+
 ## The Wheels of Lull
 
 ## Wyrmstooth
