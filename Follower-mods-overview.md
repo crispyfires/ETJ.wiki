@@ -10,6 +10,9 @@
 
 ## Melana
 
+## Redcap
+
 ## Remiel
 
 ## Xelzaz
+Modpage: [Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)
