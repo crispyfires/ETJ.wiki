@@ -11,6 +11,8 @@ Modded quest commentary:
 - Extended Cut - Saints and Seducers
 - Vigilant (though way beyond commentary, Gore evolves throughout the quest)
 
+Follower banter:
+
 Faction dislikes: 
 - Will leave you if you join the Dark Brotherhood
 
