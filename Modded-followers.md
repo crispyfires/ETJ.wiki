@@ -1,4 +1,5 @@
 ## Auri
+Modpage: [Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)
 
 ## Gore 
 Modpage: [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)
