@@ -1,7 +1,7 @@
 ## Auri
 
 ## Gore 
-Modpage: 
+Modpage: [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)
 
 Location: Peak's Shade Tower
 
@@ -12,6 +12,8 @@ Modded quest commentary:
 - Vigilant (though way beyond commentary, Gore evolves throughout the quest)
 
 Follower banter:
+- Auri
+- Remiel
 
 Faction dislikes: 
 - Will leave you if you join the Dark Brotherhood
