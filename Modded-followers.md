@@ -48,15 +48,26 @@ Modpage: [Lucien - Immersive Fully Voiced Male Follower](https://www.nexusmods.c
 
 Location: Dead Man's Drink (Falkreath)
 
-Recommended playstyle: Variable, you can train help to be a good archer, mage, or warrior
+Recommended playstyle: Variable, you can train him to be a good archer, mage, or warrior
 
 Follower banter:
 - Auri
 - Inigo
 
 ## Lucifer
+Modpage: [Lucifer - Custom Fully Voiced Argonian Follower](https://www.nexusmods.com/skyrimspecialedition/mods/44967)
+
+Location: Dragonsreach (Whiterun)
+
+Recommended playstyle: Archery, one-handed
+
+Follower banter:
+- Inigo
+- Remiel
+- Xelzaz
 
 ## Melana
+
 
 ## Redcap
 
