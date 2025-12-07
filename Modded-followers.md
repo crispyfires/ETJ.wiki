@@ -1,7 +1,7 @@
 ## Auri
 Modpage: [Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)
 
-Location: Auri's Pod (in Falkreath Hold, look at your map)
+Location: Auri's Pod (Falkreath Hold)
 
 Recommended playstyle: Archer
 
@@ -17,7 +17,7 @@ Follower banter:
 ## Gore 
 Modpage: [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)
 
-Location: Peak's Shade Tower
+Location: Peak's Shade Tower (Falkreath Hold)
 
 Recommended playstyle: Heavy armor, two-handed
 
@@ -67,7 +67,11 @@ Follower banter:
 - Xelzaz
 
 ## Melana
+Modpage: [Melana the War Maiden - An Evolving Custom Voiced Follower](https://www.nexusmods.com/skyrimspecialedition/mods/129215)
 
+Location: Bannermist Tower (Falkreath)
+
+Recommended playstyle: Light armor and one-handed for phase II (see modpage), heavy armor and two-handed for phase III
 
 ## Redcap
 
