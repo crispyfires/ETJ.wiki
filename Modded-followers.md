@@ -43,6 +43,18 @@ Follower banter:
 - Auri
 - Lucien
 
+## Khash
+Modpage: [Khash The Argonian (A Fully Custom Voiced Follower) (SOT - Sidekicks of Tamriel)](https://www.nexusmods.com/skyrimspecialedition/mods/40122)
+
+Location: The Sleeping Giant Inn (Riverwood)
+
+Recommended playstyle: Archery
+
+Follower banter:
+- Lucifer
+- Kaidan
+- Xelzaz
+
 ## Lucien
 Modpage: [Lucien - Immersive Fully Voiced Male Follower](https://www.nexusmods.com/skyrimspecialedition/mods/20035)
 
