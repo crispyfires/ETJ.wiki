@@ -94,6 +94,12 @@ Recommended playstyle: Light armor and one-handed for phase II (see modpage), he
 ## Redcap
 
 ## Remiel
+Modpage: [Remiel-Custom Voiced Dwemer Specialist and Companion](https://www.nexusmods.com/skyrimspecialedition/mods/51874)
+
+Location: Silverblood Inn (Markarth)
+
+Follower banter:
+- Xelzaz
 
 ## S'ariq
 Modpage: [Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/2227)
