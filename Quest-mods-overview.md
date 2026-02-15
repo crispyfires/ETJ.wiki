@@ -1,12 +1,7 @@
-## Beyond Reach
-Followers with commentary: 
-- Remiel
-
 ## Clockwork
 Prerequisites: Level at or above 15
 
 ## Dac0da
-
 ## Falskaar
 
 ## The Forgotten City
