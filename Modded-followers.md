@@ -29,8 +29,9 @@ Follower banter:
 - Auri
 - Remiel
 
-Faction dislikes: 
+Dislikes: 
 - Will leave you if you join the Dark Brotherhood
+- Will leave you forever if you choose to martyr at the end of Vigilant Act 3
 
 ## Inigo
 Modpage: [INIGO](https://www.nexusmods.com/skyrimspecialedition/mods/1461)
@@ -62,6 +63,10 @@ Location: Dead Man's Drink (Falkreath)
 
 Recommended playstyle: Variable, you can train him to be a good archer, mage, or warrior
 
+Modded quest commentary:
+- Moon and Star
+- Moonpath to Elsweyr
+
 Follower banter:
 - Auri
 - Inigo
@@ -79,19 +84,23 @@ Follower banter:
 - Xelzaz
 
 ## Ma'kara
-Modpage: Modpage: [Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/2227)
+Modpage: [Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/2227)
 
 Location: Near the bridge outside Darkwater Crossing
 
-
-## Melana
-Modpage: [Melana the War Maiden - An Evolving Custom Voiced Follower](https://www.nexusmods.com/skyrimspecialedition/mods/129215)
-
-Location: Bannermist Tower (Falkreath)
-
-Recommended playstyle: Light armor and one-handed for phase II (see modpage), heavy armor and two-handed for phase III
+Modded quest commentary:
+- The Forgotten City
+- Vigilant
 
 ## Redcap
+Modpage: [Redcap the Riekling - A Fully Voice-Acted Immersive Follower and Quest](http://nexusmods.com/skyrimspecialedition/mods/73441)
+
+Location: Anise's Cabin, in the basement
+
+Follower banter:
+- Inigo
+- Remiel
+- Xelzaz
 
 ## Remiel
 Modpage: [Remiel-Custom Voiced Dwemer Specialist and Companion](https://www.nexusmods.com/skyrimspecialedition/mods/51874)
@@ -99,6 +108,7 @@ Modpage: [Remiel-Custom Voiced Dwemer Specialist and Companion](https://www.nexu
 Location: Silverblood Inn (Markarth)
 
 Follower banter:
+- Thogra gra-Mugur
 - Xelzaz
 
 ## S'ariq
@@ -106,12 +116,40 @@ Modpage: [Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.
 
 Location: Riften Jail
 
+Recommended playstyle: One-handed
+
+Modded quest commentary:
+- The Forgotten City
+- Vigilant
+
+## Taliesin
+Modpage: [The Thalmor's Shadow - Taliesin (Custom Voiced Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/93413)
+
+Location: Talos Shrine south of Lake Ilinalta (Falkreath Hold)
+
+Recommended playstyle: Mage
+
+## Thogra
+Modpage: [(NEW) Thogra gra-Mugur - Orc Follower and Quest](https://www.nexusmods.com/skyrimspecialedition/mods/120007)
+
+Location: Near Nightgate Inn, on the road leading to Windhelm
+
+Follower banter:
+- Remiel
+- Xelzaz
+
 ## Xelzaz
 Modpage: [Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)
 
-Location: 
+Location: Near the Southern Morrowind Gate
 
 Modded quest commentary:
+- Miasma
 - Sirenroot
+- Wyrmstooth
 
-Faction dislikes: 
+Dislikes: 
+- Will leave you if you join the Dark Brotherhood, unless you have high enough friendship with him
+- Will leave you if you join Clan Volkihar, unless you have high enough friendship with him
+	- Please note that he will only leave you if you join Clan Volkihar – if you join the Dawnguard and have Serana turn you in the Soul Cairn, he is fine with that
+	- Please note that he will leave your game if you Clan Volkihar if you don't bring him along with you when you join
