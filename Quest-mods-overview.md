@@ -16,6 +16,8 @@ LOTD Displays: <span style="color:red">No</span>
 LOTD displays: <span style="color:green">Yes</span>
 
 ## The Gray Cowl of the Nocturnal
+[The Gray Cowl of the Nocturnal](https://www.nexusmods.com/skyrimspecialedition/mods/4509)
+
 LOTD displays: <span style="color:green">Yes</span>
 
 
