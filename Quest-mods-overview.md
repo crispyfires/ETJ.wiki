@@ -107,15 +107,21 @@ Followers with commentary:
 
 LOTD Displays: <span style="color:red">No</span>
 
-## Skyrim Sewers
+## Skyrim Sewers 4
+[Skyrim Sewers 4](https://www.nexusmods.com/skyrimspecialedition/mods/9320)
+
 LOTD displays: <span style="color:green">Yes</span>
 
 
 ## Siege at Icemoth
+[Siege at Icemoth](https://www.nexusmods.com/skyrimspecialedition/mods/109541)
+
 LOTD Displays: <span style="color:red">No</span>
 
 
 ## The Sinister Seven
+[The Sinister Seven](https://www.nexusmods.com/skyrimspecialedition/mods/19178)
+
 LOTD displays: <span style="color:green">Yes</span>
 
 ## Sirenroot
@@ -136,17 +142,22 @@ LOTD displays: <span style="color:red">No</span>
 LOTD displays: <span style="color:red">No</span>
 
 ## Tales of Skyrim - Berserkyr
+[Tales of Skyrim - Berserkyr](https://www.nexusmods.com/skyrimspecialedition/mods/103559)
+
 LOTD displays: <span style="color:red">No</span>
 
 ## There Is No Umbra - Chapter III
+[There is No Umbra - Chapter III](https://www.nexusmods.com/skyrimspecialedition/mods/89089)
 
 LOTD displays: <span style="color:green">Yes</span>
 
 ## The Tools of Kagrenac
+[The Tools of Kagrenac](https://www.nexusmods.com/skyrimspecialedition/mods/14168)
 
 LOTD displays: <span style="color:green">Yes</span>
 
 ## Undeath
+[Undeath Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/6180)
 
 LOTD displays: <span style="color:green">Yes</span>
 
@@ -185,11 +196,16 @@ How to start:
 LOTD Displays: <span style="color:red">No</span>
 
 ## Teldryn Serious
+[Teldryn Serious - A Teldryn Sero Backstory Quest SSE](https://www.nexusmods.com/skyrimspecialedition/mods/5541)
 
 LOTD displays: <span style="color:green">Yes</span>
 
 ## The Wheels of Lull
+[The Wheels of Lull - Unwound Edition](https://www.nexusmods.com/skyrimspecialedition/mods/748)
+
 LOTD displays: <span style="color:green">Yes</span>
 
 ## Wyrmstooth
+[Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565)
+
 LOTD displays: <span style="color:green">Yes</span>
