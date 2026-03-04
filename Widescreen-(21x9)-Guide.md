@@ -1,3 +1,5 @@
+< [[Home]]
+
 ## ElderTeej Version
 The specific instructions below apply to ElderTeej v4.x.  
 
@@ -43,3 +45,5 @@ Most users of large scaling monitors enable Screen Scaling in Windows.  This can
 6. Uncheck "Lore-Friendly Load Screen Compendium (16-9) (4K)" and Check "Lore-Friendly Load Screen Compendium (21-9) (4K)"
 
 ![wiki widescreen MO2 Norden MainMenu LoadScreen](https://github.com/user-attachments/assets/835242f4-c773-434e-97e6-203100e35bf7)
+
+< [[Home]]
