@@ -1,5 +1,5 @@
 <a id="top"></a>
-# Valdacil's Recommendations for Players
+# New Player Recommendations
 
 ## Table of Contents
 < [[Home]]<BR>
