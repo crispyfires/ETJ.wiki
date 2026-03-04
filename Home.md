@@ -3,6 +3,7 @@ Welcome to the ElderTeej wiki!
 ## Getting Started
 - [[Gameplay Guide]] -- Basic information for getting started, configuring SSSO3 and important mods of note
 - [[Widescreen (21x9) Guide]] -- How to enable Ultra-wide (21x9) support
+- [[New Player Recommendations]] -- High level recommendations for all new players regarding where to find information and support
 - [[Performance Guide]] -- Some tips for improving performance if you are struggling with FPS
 - [[Troubleshooting]] -- Tips for troubleshooting crashes and receiving support
 
