@@ -14,7 +14,7 @@ Most users of large scaling monitors enable Screen Scaling in Windows.  This can
 1. Open MO2 from ElderTeej
 2. On the line of icons above the left side mod list, click on the folder icon > Open Instance Folder (this will open to your ElderTeej install folder)
 
-![wiki widescreen MO2 folder icon](https://github.com/user-attachments/assets/8ad6be2c-b890-4b78-bc40-0356bca30a11)
+![wiki widescreen MO2 folder icon](/images/wiki.widescreen.MO2.folder.icon.jpg)
 
 3. Open the Stock Game folder
 4. Right Click SkyrimSE.exe > Properties
