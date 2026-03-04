@@ -17,6 +17,6 @@ Welcome to the ElderTeej wiki!
 ## Downloadable Guides and Checklists
 
 - [LotD Events and Non-TCC Checklists](./files/LotD%20Events%20and%20Non-TCC%20Checklists.ods)
-- <a href="./wiki/files/LotD%20Events%20and%20Non-TCC%20Checklists.ods?raw=true">LotD Events and Non-TCC Checklists</a>
+- <a href="../wiki/files/LotD%20Events%20and%20Non-TCC%20Checklists.ods?raw=true">LotD Events and Non-TCC Checklists</a>
 - <a href="./LotD%20Events%20and%20Non-TCC%20Checklists.ods?raw=true">LotD Events and Non-TCC Checklists</a>
 - [LotD Events and Non-TCC Checklists](/<OWNER>/<REPO>/wiki/files/LotD%20Events%20and%20Non-TCC%20Checklists.ods)
