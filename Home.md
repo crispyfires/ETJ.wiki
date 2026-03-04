@@ -1,14 +1,14 @@
 Welcome to the ElderTeej wiki!
 
 ## Getting Started
-- [[Gameplay Guide]]
-- [[Widescreen (21x9) Guide]]
-- [[Performance Guide]]
-- [[Troubleshooting]]
+- [[Gameplay Guide]] -- Basic information for getting started, configuring SSSO3 and important mods of note
+- [[Widescreen (21x9) Guide]] -- How to enable Ultra-wide (21x9) support
+- [[Performance Guide]] -- Some tips for improving performance if you are struggling with FPS
+- [[Troubleshooting]] -- Tips for troubleshooting crashes and receiving support
 
 ## Followers
-- [[Modded Followers]]
+- [[Modded Followers]] -- List of mod added followers, where to find them and other details
 
 ## Quests
-- [[Quest Mods Overview]]
-- [[Quest Timing Changes]]
+- [[Quest Mods Overview]] -- List of content mods and whether they have LotD displays
+- [[Quest Timing Changes]] -- Information about alterations to quest start requirements
