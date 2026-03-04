@@ -1,3 +1,5 @@
+< [[Home]]
+
 ## Auri
 **Modpage**: [Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)
 
@@ -153,3 +155,5 @@
 - Will leave you if you join Clan Volkihar, unless you have high enough friendship with him
 	- Please note that he will only leave you if you join Clan Volkihar – if you join the Dawnguard and have Serana turn you in the Soul Cairn, he is fine with that
 	- Please note that he will leave your game if you Clan Volkihar if you don't bring him along with you when you join
+
+< [[Home]]
