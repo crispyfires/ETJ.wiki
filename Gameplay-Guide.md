@@ -1,3 +1,5 @@
+< [[Home]]
+
 ## Getting Started  
 
 Create your character in Race Menu. There are presets available to test out by clicking on the Presets tab in the upper right-hand corner of the screen. You will have the option to Save Preset or Load Preset at the bottom of your screen- you can save your current build for future use, or load up one of the ones the list comes with from here. Please note that if you make a preset, the Discord has a channel to share it that will occasionally get included in the list!  
@@ -98,3 +100,4 @@ Ingredients will be restored to your inventory when crafting or when in a safe l
 
 Please remember: ingredients that are auto-stored will need to be manually retrieved if needing them for a quest, like in the Lost Echo Cave, where a glowing mushroom is needed. You will need to retrieve a mushroom from your stored ingredients to actually have one on hand for the quest.
 
+< [[Home]]
