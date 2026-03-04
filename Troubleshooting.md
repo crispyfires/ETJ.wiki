@@ -1,3 +1,5 @@
+< [[Home]]
+
 ## Kodex Reports  
 
 Thanks to our friend kyler45, there is a plugin included with the list called [Kodex](https://www.nexusmods.com/skyrimspecialedition/mods/157869) that allows us to run a report to see if there are added mods or mods not matching the list's expected outputs, to see if any of your files are out of date or possibly corrupted. To run it, open the MO2 Tools menu (the puzzle piece icon at the top) and select Generate Support Report:  
@@ -79,3 +81,4 @@ From here, you can expand every worldspace edit in the patch; you are looking fo
 
 If the word "Landscape" is red, you will need to drag the column that says "ElderTeej Master Patch.esp" at the top over the column that says "Synthesis.esp." Once you have confirmed that all landscape edits from the master patch are the winning values, exit xEdit and save when prompted. This process is applicable for **any** time you run Synthesis.  
 
+< [[Home]]
