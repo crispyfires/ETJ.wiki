@@ -1,3 +1,5 @@
+< [[Home]]
+
 There are a few options to improve performance on the list:  
 
 - First, before you do anything else, enable [Upscaling](https://www.nexusmods.com/skyrimspecialedition/mods/156952) under the Lighting section in MO2. You can adjust it to your liking in the CS Menu, which you can access by pressing the end key. If that doesn't resolve the performance issues, then continue.
@@ -14,3 +16,5 @@ There are a few options to improve performance on the list:
   
 
 - [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557) is also included with the list if you want to use it to knock down VRAM usage from the textures the list uses. I highly recommend re-running all outputs AFTER Synthesis if you use VRAMr.
+
+< [[Home]]
