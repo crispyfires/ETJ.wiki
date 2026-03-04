@@ -13,3 +13,7 @@ Welcome to the ElderTeej wiki!
 ## Quests
 - [[Quest Mods Overview]] -- List of content mods and whether they have LotD displays
 - [[Quest Timing Changes]] -- Information about alterations to quest start requirements
+
+## Downloadable Guides and Checklists
+
+- <a href="files/LotD%20Events%20and%20Non-TCC%20Checklists.ods?raw=true">LotD Events and Non-TCC Checklists</a>
