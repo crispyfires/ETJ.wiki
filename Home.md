@@ -88,7 +88,7 @@ Welcome to the ElderTeej wiki!
   <tbody>
     <tr>
       <td width="300" valign="top">
-        <a href="https://github.com/tpartridge89/ElderTeej/blob/main/Gameplay%20Guide.md">ElderTeej Gameplay Guide</a>
+        <a href="../blob/main/Gameplay%20Guide.md">ElderTeej Gameplay Guide</a>
       </td>
       <td>
         The ElderTeej Gameplay Guide provides information about key mods contained within ElderTeej and first steps after launching the game.  Everyone should review this guide, especially before asking for support.
