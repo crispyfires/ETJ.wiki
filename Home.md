@@ -2,7 +2,7 @@
 Welcome to the ElderTeej wiki!
 
 ## Table of Contents
-< [Back to Readme](../README.md)<BR>
+< [Back to Readme](../blob/main/README.md)<BR>
 < [ETJ Gameplay Guide](/Gameplay%20Guide.md)
 1. [Getting Started](#getting-started)
 2. [Followers](#followers)
