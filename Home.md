@@ -158,6 +158,14 @@ Welcome to the ElderTeej wiki!
         Spreadsheet including a list of the Interesting NPC followers and quests.
       </td>
     </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://gamefaqs.gamespot.com/boards/615805-the-elder-scrolls-v-skyrim/74545806">Ordinator Wild Shrines Locations</a>
+      </td>
+      <td valign="top">
+        Gamefaqs post listing where to find the Wild Shrines from Ordinator's Alteration tree.
+      </td>
+    </tr>
   </tbody>
 </table>
  ^ <a href="#top">Back to Top</a>
