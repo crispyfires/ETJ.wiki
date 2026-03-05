@@ -1,4 +1,15 @@
+<a id="top"></a>
 Welcome to the ElderTeej wiki!
+
+## Table of Contents
+< [Back to Readme](/README.md)<BR>
+< [ETJ Gameplay Guide](/Gameplay%20Guide.md)
+1. [Getting Started](#getting-started)
+2. [Followers](#followers)
+3. [Quests](#quests)
+4. [Downloadable Guides and Checklists](#dowloadable-guides-and-checklists)
+5. [Other Guides](#other-guides)
+6. [Tools](#tools)
 
 ## Getting Started
 - [[Gameplay Guide]] -- Basic information for getting started, configuring SSSO3 and important mods of note
@@ -13,6 +24,9 @@ Welcome to the ElderTeej wiki!
 ## Quests
 - [[Quest Mods Overview]] -- List of content mods and whether they have LotD displays
 - [[Quest Timing Changes]] -- Information about alterations to quest start requirements
+
+ ^ <a href="#top">Back to Top</a>
+ <BR><BR>
 
 ## Downloadable Guides and Checklists
 
@@ -59,3 +73,132 @@ Welcome to the ElderTeej wiki!
     </tr>   
   </tbody>
 </table>
+ ^ <a href="#top">Back to Top</a>
+ <BR><BR>
+
+## Other Guides
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Guide</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="300" valign="top">
+        <a href="https://github.com/tpartridge89/ElderTeej/blob/main/Gameplay%20Guide.md">ElderTeej Gameplay Guide</a>
+      </td>
+      <td>
+        The ElderTeej Gameplay Guide provides information about key mods contained within ElderTeej and first steps after launching the game.  Everyone should review this guide, especially before asking for support.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://en.uesp.net/wiki/Skyrim:Skyrim">Unofficial Elder Scrolls Pages: Skyrim</a>
+      </td>
+      <td valign="top">
+        UESP has a vast wealth of knowledge about items, quests, NPCs, spells etc including walkthroughs, known bugs and workarounds, FormIDs and console commands.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://gamemap.uesp.net/sr/?world=skyrim">UESP Interactive Skyrim Map</a>
+      </td>
+      <td valign="top">
+        UESP version of an interactive Skyrim map.  Also contains other maps like Soltheim.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://mapgenie.io/skyrim/maps/skyrim">Map Genie Interactive Map</a>
+      </td>
+      <td valign="top">
+        Another interactive map on the Map Genie platform.  Can create an account and track your progress if desired.  Has Skyrim and Soltheim maps.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://en.uesp.net/wiki/Skyrim:Soul_Cairn">Soul Cairn Detailed Walkthrough</a>
+      </td>
+      <td valign="top">
+        A detailed walkthrough of the Soul Cairn posted on UESP.  Following this guide will result in 100% completion of quests and collectibles in the Soul Cairn.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://www.nexusmods.com/skyrim/mods/51284">Skyrim Quest Checklist and Quest Mod Checklists</a>
+      </td>
+      <td valign="top">
+        A checklist for Skyrim (including DLCs) and a number of mods (like Falskaar, Wyrmstooth, etc).  Made someone obsolete by inclusion of Completionist in ElderTeej unless you prefer to manually track things.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://legacy-of-the-dragonborn.fandom.com/wiki/Main_Gallery">Legacy of the Dragonborn Wiki</a>
+      </td>
+      <td valign="top">
+        The Legacy of the Dragonborn Wiki contains information about all quests, events and displays in Legacy of the Dragonborn.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://3dnpc.com/wiki/interesting-npcs/">Intesting NPCs Wiki</a>
+      </td>
+      <td valign="top">
+        Interesting NPCs author Wiki containing detailed information about NPCs and quests in the Interesting NPCs mod.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://www.nexusmods.com/skyrimspecialedition/mods/166811">Interesting NPCs Guide and Checklist</a>
+      </td>
+      <td valign="top">
+        Spreadsheet including a list of the Interesting NPC followers and quests.
+      </td>
+    </tr>
+  </tbody>
+</table>
+ ^ <a href="#top">Back to Top</a>
+ <BR><BR>
+
+
+## Tools
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Guide</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="300" valign="top">
+        <a href="https://discord.gg/r4YnyqGBBA">ElderTeej Discord</a>
+      </td>
+      <td valign="top">
+        The ElderTeej Discord is the best place to receive support, follow what is happening with the list, or chat with other players about content and their experiences.  It is a friendly and helpful community and all players are welcome.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://www.skyrimcrashdecoder.com/">Skryim Crash Decoder</a>
+      </td>
+      <td valign="top">
+        Upload a crash log generated by Crash Logger to try to interpret the error.  This one is fairly simple and easier to read for a novice but doesn't give as detailed information.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://phostwood.github.io/crash-analyzer/skyrim.html?analyzeFullLog">Phostwood's Skyrim Crash Analyzer</a>
+      </td>
+      <td valign="top">
+        Provides much more detailed analysis versus Skyrim Crash Decoder, but can be more difficult to understand if you don't understand the output.
+      </td>
+    </tr>
+  </tbody>
+</table>
+ ^ <a href="#top">Back to Top</a>
+ <BR><BR>
