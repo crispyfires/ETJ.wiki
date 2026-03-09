@@ -10,9 +10,9 @@
 
 ## First Steps
 
-The nice thing about Wabbajack lists is that users don't have to figure out how to build a list or worry about mod conflict resolution.  But often there are so many mods in the list that users aren't familiar with all the mods affecting their game.  It is therefore the responsibility of the user to gain sufficient familiarity to play the curated version of Skyrim and to understand what is a modded experience vs. something that isn't working as intended.
+The nice thing about Wabbajack lists is that users don't have to figure out how to build a list or worry about mod conflict resolution. But often there are so many mods in the list that users aren't familiar with all the mods affecting their game. It is therefore the responsibility of the user to gain sufficient familiarity to play the curated version of Skyrim and to understand what is a modded experience vs. something that isn't working as intended.
 
-### Review the ETJ Readme, GamePlay Guide, and ETJ Wiki
+### Review the Documentation
 
 First step should be to fully read the [ETJ Readme](/README.md), [ETJ Gamplay Guide](/Gameplay%20Guide.md) and ETJ Wiki [[Home]].  These contain baseline information about important mods included in the list and tips on how to play some of those mods.  These are good items to peruse while Wabbajack is downloading the list.
 
@@ -20,11 +20,11 @@ First step should be to fully read the [ETJ Readme](/README.md), [ETJ Gamplay Gu
 
 After reviewing the ETJ Readme and Gameplay Guide, further support can be found at the [ETJ Discord](https://discord.gg/EeKaKE4s).  We have cultivated a very chill and helpful community.  There you will find Announcements regarding list updates, a Support channel, and a place to share your screenshots and character stories.
 
-### Review MO2 Mods
+### MO2 Mods
 
 Once the list is fully downloaded via Wabbajack, it can be a good idea to look through MO2 to review the mods present.  Specifically, check mods under the Gameplay Changes section so you are familiar with things like Magic and Perk overhauls.  If you aren't familiar with a specific mod, Rt. Click that mod in MO2's list then select Visit on Nexus which will open the mod page in your browser.
 
-### Review MCM Menus
+### MCM Menus
 
 After launching the game the first time and creating your character, you should wait until message stop processing.  Then you are free to open the MCM menu.  It is very useful to understand what gameplay effects are present and tweak those to your preferences if desired.
 
@@ -34,7 +34,7 @@ After launching the game the first time and creating your character, you should 
 
 A good place for support for ETJ related issues is the Discord (see above).  However, it is helpful to do some due diligence:
 1. Before asking for support, review the items above to see if you can answer the question based on included mods.
-2. Check for Announcements or pinned posts in the Support channel to see if your issue has already been addressed.
+2. Check for announcements (in the #announcements channel) or pinned posts in the support channel (#support) to see if your issue has already been addressed.
 3. Search the Discord to see if someone has previously asked the same question.
 4. Is the issue specific to ETJ or an issue with an included mod?  While the ETJ team curates the modlist, we cannot provide support for the individual mods not written by members of the team.  We'll offer our best effort but, if the issue is with a specific mod, you may find better support on the specific mod's Nexus page.
 
