@@ -5,7 +5,7 @@
 
 **Location**: Auri's Pod (Falkreath Hold)
 
-**Recommended playstyle**: Archer
+**Recommended playstyle**: Archery
 
 **Modded quest commentary**:
 - Vigilant
@@ -15,6 +15,15 @@
 - Inigo
 - Kaidan
 - Lucien
+
+## Feris
+**Modpage**: [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)
+
+**Location**: Bannered Mare (Whiterun)
+
+**Recommended playstyle**: Archery, one-handed
+
+**Mod
 
 ## Gore 
 **Modpage**: [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)
@@ -45,6 +54,16 @@
 **Follower banter**:
 - Auri
 - Lucien
+
+## Kaidan
+**Modpage**: [Kaidan 2 Extended Edition](https://www.nexusmods.com/skyrimspecialedition/mods/63348)
+
+**Location**: Abandoned Prison (Eastmarch Hold)
+
+**Recommended playstyle**: 
+
+**Follower Banter**:
+- Auri
 
 ## Khash
 **Modpage**: [Khash The Argonian (A Fully Custom Voiced Follower) (SOT - Sidekicks of Tamriel)](https://www.nexusmods.com/skyrimspecialedition/mods/40122)
@@ -123,6 +142,13 @@
 **Modded quest commentary**:
 - The Forgotten City
 - Vigilant
+
+## Shirley
+**Modpage**: [Shirley - A Skyrim Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/45956)
+
+**Location**: Brightwood (Morthal Hold)
+
+**Recommended playstyle**: Two-handed
 
 ## Taliesin
 **Modpage**: [The Thalmor's Shadow - Taliesin (Custom Voiced Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/93413)
