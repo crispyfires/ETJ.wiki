@@ -23,6 +23,9 @@
 
 **Recommended playstyle**: Archery, one-handed
 
+**Dislikes**: 
+- Will leave you forever if you join the Dark Brotherhood
+
 **Mod
 
 ## Gore 
