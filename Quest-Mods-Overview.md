@@ -10,18 +10,18 @@ LOTD displays: :white_check_mark:
 ## DAc0da
 [DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405)
 
+Prerequisites:
+- Level at or above 25
+- Complete [Yngol's Barrow](https://en.uesp.net/wiki/Skyrim:Yngol%27s_Barrow)
+
 LOTD Displays: :x:
 
 ## Falskaar
 [Falskaar](https://www.nexusmods.com/skyrimspecialedition/mods/2057)
 
-LOTD displays: :white_check_mark:
-
-## The Gray Cowl of the Nocturnal
-[The Gray Cowl of the Nocturnal](https://www.nexusmods.com/skyrimspecialedition/mods/4509)
+How to start: Speak to Jalamar in Riften
 
 LOTD displays: :white_check_mark:
-
 
 ## The Forgotten City
 [The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)
@@ -36,8 +36,43 @@ Followers with commentary:
 
 LOTD displays: :white_check_mark:
 
+## Glenmoril
+Delayed by [GLEN-MORIL - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57963).
+
+Prerequisites: 
+- be level 25+  
+- complete Discerning the Transmundane  
+- complete Waking Nightmare  
+- complete At the Summit of Apocrypha (Dragonborn DLC)
+- complete Censored Fate (Dac0da)  
+- complete Act 4 of Vigilant (Vigilant)  
+- complete Sacred Anatomancer (Vigilant)  
+- complete Ghost in the Mirror (Glenmoril dream visitor quest – see below)  
+
+You must do the following to start Glenmoril's meta quest:  
+- trigger at least 1 space-time fracture  
+- complete Censored Fate (requires Dac0da mod)  
+
+You must do the following to start Glenmoril's dream visitor quest:  
+- be level 25+ OR trigger at least 3 space-time fractures  
+- complete Discerning the Transmundane  
+- complete Waking Nightmare  
+- complete Censored Fate (Dac0da)  
+- complete Act 4 of Vigilant (Vigilant)  
+- complete Sacred Anatomancer (Vigilant)  
+- Sleep  
+
+LOTD Displays: :x:
+
+## The Gray Cowl of the Nocturnal
+[The Gray Cowl of the Nocturnal](https://www.nexusmods.com/skyrimspecialedition/mods/4509)
+
+How to start: Touch the Gray Fox bust inside the House of the Thief located along the river between Ivarstead and Riften.
+
+LOTD displays: :white_check_mark:
+
 ## Helgen Reborn
-[Helgen Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/5673)
+[Helgen Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/5673) lets you rebuild Helgen to its former glory, or perhaps even better.
 
 LOTD displays: :white_check_mark:
 
@@ -57,16 +92,31 @@ LOTD displays: :white_check_mark:
 Prerequisites: 
 - [The Break of Dawn](https://en.uesp.net/wiki/Skyrim:The_Break_of_Dawn)
 
+How to start: 
+- Wait in any major city
+OR
+- Speak to High Priestess Alara near [Rimerock Burrow](https://en.uesp.net/wiki/Skyrim:Rimerock_Burrow) (far west of Solitude)
+
 LOTD Displays: :x:
 
 ## Miasma
 [Miasma](https://www.nexusmods.com/skyrimspecialedition/mods/149879)
+
+Prerequisites: None, but it is recommended for the player character to be at least level 20
+
+How to start: Speak to Haj-Xul at the Retching Netch (Raven Rock)
+
+Followers with commentary:
+- Xelzaz
 
 LOTD Displays: :x:
 
 
 ## Moon and Star
 [Moon and Star](https://www.nexusmods.com/skyrimspecialedition/mods/4301)
+
+Followers with commentary:
+- Lucien
 
 LOTD displays: :white_check_mark:
 
@@ -141,10 +191,17 @@ LOTD displays: :x:
 ## Summerset Isle
 [Summerset Isle](https://www.nexusmods.com/skyrimspecialedition/mods/72004)
 
+Prerequisites
+- Become Arch-Mage of the College of Winterhold
+
+How to start: Speak to the courier at the Frozen Hearth (Winterhold)
+
 LOTD displays: :x:
 
 ## Tales of Skyrim - Berserkyr
 [Tales of Skyrim - Berserkyr](https://www.nexusmods.com/skyrimspecialedition/mods/103559)
+
+How to start: Talk to Rudir at the Four Shields Tavern (Dragon Bridge)
 
 LOTD displays: :x:
 
@@ -166,6 +223,16 @@ LOTD displays: :white_check_mark:
 ## Unslaad
 [Unslaad](https://www.nexusmods.com/skyrimspecialedition/mods/11789)
 
+Delayed by [UNSLAAD - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57966).
+
+Prerequisites:
+- be level 25+  
+- complete Dragonslayer (final main quest)  
+- complete Censored Fate (Dac0da)  
+- complete Act 4 of Vigilant (Vigilant)  
+- complete Sacred Anatomancer (Vigilant)  
+- complete Feast of Love (Glen-Moril)  
+
 LOTD displays: :x:
 
 ## Vigilant
@@ -184,6 +251,8 @@ Followers with commentary:
 - Ma'kara (Khajiit Will Follow)
 - Nanak (Khajiit Will Follow)
 - S'ariq (Khajiit Will Follow)
+
+LOTD displays: :x:
 
 ## Warden of the Coast 
 [Warden of the Coast](https://www.nexusmods.com/skyrimspecialedition/mods/79828)

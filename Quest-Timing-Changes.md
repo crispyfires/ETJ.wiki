@@ -14,44 +14,8 @@ There are a few mods that delay the timing of quests/DLCs in the list:
 
   <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/1bd3b373-c3d6-44e4-81b0-1dadf205d029" />  
 
-- [The Gray Cowl of Nocturnal](https://www.nexusmods.com/skyrimspecialedition/mods/141327): the list has an optional delayed start- the quest only triggers by touching the Gray Fox bust inside the House of the Thief located along the river between Ivarstead and Riften.  
-
 - [DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031): requires you to both be above level 25 and have finished the Yngol's Barrow quest before the mod Dac0da can be started.
 
-- [GLEN-MORIL - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57963): makes it so you must do the following to start Glenmoril's main questline:
-
-  - be level 25+  
-  - complete Discerning the Transmundane  
-  - complete Waking Nightmare  
-  - complete At the Summit of Apocrypha (Dragonborn DLC)
-  - complete Censored Fate (Dac0da)  
-  - complete Act 4 of Vigilant (Vigilant)  
-  - complete Sacred Anatomancer (Vigilant)  
-  - complete Ghost in the Mirror (Glenmoril dream visitor quest – see below)  
-
-  You must do the following to start Glenmoril's meta quest:  
-
-  - trigger at least 1 space-time fracture  
-  - complete Censored Fate (requires Dac0da mod)  
-
-  You must do the following to start Glenmoril's dream visitor quest:  
-
-  - be level 25+ OR trigger at least 3 space-time fractures  
-  - complete Discerning the Transmundane  
-  - complete Waking Nightmare  
-  - complete Censored Fate (Dac0da)  
-  - complete Act 4 of Vigilant (Vigilant)  
-  - complete Sacred Anatomancer (Vigilant)  
-  - sleep  
-
-- [UNSLAAD - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/57966): makes it so you must do the following to start Unslaad:  
-
-  - be level 25+  
-  - complete Dragonslayer (final main quest)  
-  - complete Censored Fate (Dac0da)  
-  - complete Act 4 of Vigilant (Vigilant)  
-  - complete Sacred Anatomancer (Vigilant)  
-  - complete Feast of Love (Glen-Moril)  
  
 - [Radiant Requirements MCM](https://www.nexusmods.com/skyrimspecialedition/mods/45427): allows you to delay certain radiant quests until you're a certain level.
 
