@@ -124,6 +124,9 @@ LOTD displays: :white_check_mark:
 ## Moonpath to Elsweyr
 [Moonpath to Elsweyr](https://www.nexusmods.com/skyrimspecialedition/mods/4341)
 
+Followers with commentary:
+- Lucien
+
 LOTD displays: :white_check_mark:
 
 ## Olenveld
@@ -144,8 +147,6 @@ LOTD Displays: :x:
 ## Project AHO
 
 [Project AHO](https://www.nexusmods.com/skyrimspecialedition/mods/15996)
-
-Prerequisites:
 
 Followers with commentary:
 
@@ -175,6 +176,8 @@ LOTD displays: :white_check_mark:
 ## Siege at Icemoth
 [Siege at Icemoth](https://www.nexusmods.com/skyrimspecialedition/mods/109541)
 
+How to start: Travel to the Old Wooden Jetty at the most northwestern beach in Skyrim (west of Northwatch Keep). Read the journal in the dead mercenary's inventory next to the boat and then take the boat to go to Fort Icemoth.
+
 LOTD Displays: :x:
 
 
@@ -198,7 +201,7 @@ LOTD displays: :x:
 ## Summerset Isle
 [Summerset Isle](https://www.nexusmods.com/skyrimspecialedition/mods/72004)
 
-Prerequisites
+Prerequisites:
 - Become Arch-Mage of the College of Winterhold
 
 How to start: Speak to the courier at the Frozen Hearth (Winterhold)
@@ -224,6 +227,8 @@ LOTD displays: :white_check_mark:
 
 ## Undeath
 [Undeath Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/6180)
+
+Prerequisites: 
 
 LOTD displays: :white_check_mark:
 
@@ -285,6 +290,12 @@ LOTD displays: :white_check_mark:
 
 ## Wyrmstooth
 [Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565)
+
+Prerequisites:
+- Level at least 10
+- Way of the Voice completed
+
+How to start: A courier named Theodyn Bienne will track you down, starting from the Bannered Mare in Whiterun.
 
 LOTD displays: :white_check_mark:
 
