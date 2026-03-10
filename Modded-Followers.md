@@ -26,8 +26,6 @@
 **Dislikes**: 
 - Will leave you forever if you join the Dark Brotherhood
 
-**Mod
-
 ## Gore 
 **Modpage**: [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)
 
