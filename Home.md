@@ -144,7 +144,7 @@ Welcome to the ElderTeej wiki!
     </tr>
     <tr>
       <td valign="top">
-        <a href="https://3dnpc.com/wiki/interesting-npcs/">Intesting NPCs Wiki</a>
+        <a href="https://3dnpc.com/wiki/interesting-npcs/">Interesting NPCs Wiki</a>
       </td>
       <td valign="top">
         Interesting NPCs author Wiki containing detailed information about NPCs and quests in the Interesting NPCs mod.
