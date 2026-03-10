@@ -3,7 +3,7 @@
 ## Clockwork
 [Clockwork (SSE)](https://www.nexusmods.com/skyrimspecialedition/mods/4155)
 
-Prerequisites: Level at or above 15
+Prerequisites: Level at least 15
 
 LOTD displays: :white_check_mark:
 
@@ -11,7 +11,7 @@ LOTD displays: :white_check_mark:
 [DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405)
 
 Prerequisites:
-- Level at or above 25
+- Level at least 25
 - Complete [Yngol's Barrow](https://en.uesp.net/wiki/Skyrim:Yngol%27s_Barrow)
 
 LOTD Displays: :x:
@@ -26,7 +26,7 @@ LOTD displays: :white_check_mark:
 ## The Forgotten City
 [The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)
 
-Prerequisites: Level at or above 25
+Prerequisites: Level at least 25
 
 Followers with commentary:
 - Bikhai (Khajiit Will Follow)
@@ -129,8 +129,15 @@ LOTD displays: :white_check_mark:
 ## Olenveld
 [Olenveld](https://www.nexusmods.com/skyrimspecialedition/mods/133579)
 
+How to start: Pick up and read a note in a cabin behind a glacier behind Septimus Signus's Outpose (see mod page for more detail)
+
 ## Penitus Oculatus
 [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061)
+
+Prerequisites:
+- Complete [Destroy the Dark Brotherhood](https://en.uesp.net/wiki/Skyrim:Destroy_the_Dark_Brotherhood!)
+
+How to start: Speak to Commander Maro at the Penitus Oculatus Outpost in Dragon Bridge
 
 LOTD Displays: :x:
 
@@ -148,7 +155,7 @@ LOTD displays: :white_check_mark:
 [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) greatly expands the Saints and Seducers questline from the Creation Club, featuring professionally voice-acted NPCs and a fully rebuilt Shivering Isles, paying homage to _Oblivion_'s Shivering Isles DLC.
 
 Prerequisites: 
-- Level at or above 20 
+- Level at least 20 
 - The Mind of Madness
 
 How to start: 
