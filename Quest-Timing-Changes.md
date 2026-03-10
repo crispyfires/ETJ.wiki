@@ -13,9 +13,6 @@ There are a few mods that delay the timing of quests/DLCs in the list:
   <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/26e85fa1-8505-47fe-bee7-63bd76594dd3" />
 
   <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/1bd3b373-c3d6-44e4-81b0-1dadf205d029" />  
-
-- [DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031): requires you to both be above level 25 and have finished the Yngol's Barrow quest before the mod Dac0da can be started.
-
  
 - [Radiant Requirements MCM](https://www.nexusmods.com/skyrimspecialedition/mods/45427): allows you to delay certain radiant quests until you're a certain level.
 
