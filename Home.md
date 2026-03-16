@@ -7,9 +7,10 @@ Welcome to the ElderTeej wiki!
 1. [Getting Started](#getting-started)
 2. [Followers](#followers)
 3. [Quests](#quests)
-4. [Downloadable Guides and Checklists](#dowloadable-guides-and-checklists)
-5. [Other Guides](#other-guides)
-6. [Tools](#tools)
+4. [Rule 11](#rule-11)
+5. [Downloadable Guides and Checklists](#dowloadable-guides-and-checklists)
+6. [Other Guides](#other-guides)
+7. [Tools](#tools)
 
 ## Getting Started
 - [[Gameplay Guide]] -- Basic information for getting started, configuring SSSO3 and important mods of note
@@ -24,6 +25,9 @@ Welcome to the ElderTeej wiki!
 ## Quests
 - [[Quest Mods Overview]] -- List of content mods and whether they have LotD displays
 - [[Quest Timing Changes]] -- Information about alterations to quest start requirements
+
+## Rule 11
+- [[Valdacil's Survival Mods]] -- Valdacil's recommendations for Skyrim Survival experience built on ETJ
 
  ^ <a href="#top">Back to Top</a>
  <BR><BR>
