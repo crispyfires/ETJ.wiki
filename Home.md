@@ -27,6 +27,7 @@ Welcome to the ElderTeej wiki!
 - [[Quest Timing Changes]] -- Information about alterations to quest start requirements
 
 ## Rule 11
+- [[Mods to Avoid]] -- List of mods the ETJ staff has identified with issues or incompatibilities
 - [[Valdacil's Survival Mods]] -- Valdacil's recommendations for Skyrim Survival experience built on ETJ
 
  ^ <a href="#top">Back to Top</a>
