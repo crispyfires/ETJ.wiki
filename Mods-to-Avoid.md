@@ -13,6 +13,7 @@ While AI involvement in writing software is not necessarily a sign of bad qualit
 
 <details>
   <summary>Full list</summary>
+
   - [Ultimate Asset Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/174603)
   - [Ultimate Audio Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/174611)
   - [Ultimate Hotkey Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/174612)
@@ -20,6 +21,7 @@ While AI involvement in writing software is not necessarily a sign of bad qualit
   - [Ultimate Drawcalls Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/174631)
   - [NIF Performance Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/169590)
   - [NIF Performance Analyzer (Standalone version)](https://www.nexusmods.com/skyrimspecialedition/mods/170029)
+
 </details>
 
 The Analyzer series of mods by [Arka9d](https://www.nexusmods.com/profile/Arka9d) and [AlhimikPh](https://www.nexusmods.com/profile/AlhimikPh) are very clearly vibe-coded and detect more false flags than actual issues. Additonally, at the time of writing (16 March 2026), it treats possible issues as things guaranteed to break your game. Ironically, removing the mods it tells you to will likely brick your game or save.
