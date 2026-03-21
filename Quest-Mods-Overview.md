@@ -184,6 +184,8 @@ LOTD Displays: :x:
 ## The Sinister Seven
 [The Sinister Seven](https://www.nexusmods.com/skyrimspecialedition/mods/19178) sends mysterious assassins after you with equally mysterious masks. Defeat them to claim the dark powers of these masks for yourself.
 
+Prerequisites: Quest starts at 12.  Assassins hunt you every 2 levels thereafter.  Adjustable in the MCM.
+
 LOTD displays: :white_check_mark:
 
 ## Sirenroot
