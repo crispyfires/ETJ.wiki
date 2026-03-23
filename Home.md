@@ -7,10 +7,11 @@ Welcome to the ElderTeej wiki!
 1. [Getting Started](#getting-started)
 2. [Followers](#followers)
 3. [Quests](#quests)
-4. [Rule 11](#rule-11)
-5. [Downloadable Guides and Checklists](#dowloadable-guides-and-checklists)
-6. [Other Guides](#other-guides)
-7. [Tools](#tools)
+4. [Perks](#perks)
+5. [Rule 11](#rule-11)
+6. [Downloadable Guides and Checklists](#dowloadable-guides-and-checklists)
+7. [Other Guides](#other-guides)
+8. [Tools](#tools)
 
 ## Getting Started
 - [[Gameplay Guide]] -- Basic information for getting started, configuring SSSO3 and important mods of note
@@ -22,10 +23,14 @@ Welcome to the ElderTeej wiki!
 
 ## Followers
 - [[Modded Followers]] -- List of mod added followers, where to find them and other details
+- See additional Follower Guide in [Downloadable Guides and Checklists](#dowloadable-guides-and-checklists)
 
 ## Quests
 - [[Quest Mods Overview]] -- List of content mods and whether they have LotD displays
 - [[Quest Timing Changes]] -- Information about alterations to quest start requirements
+
+## Perks
+- [[Ordinator Wild Shine Locations]] -- Locations to find the Shrines for the Wild Shrines Alteration Perk
 
 ## Rule 11
 - [[Mods to Avoid]] -- List of mods the ETJ staff has identified with issues or incompatibilities
